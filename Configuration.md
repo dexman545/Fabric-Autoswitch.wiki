@@ -21,3 +21,7 @@ Config:
     @DefaultValue("true")
     //AutoSwitch for PvE
     Boolean switchForMobs();
+
+    @DefaultValue("true")
+    //AutoSwitch when in multiplayer
+    Boolean switchInMP();
