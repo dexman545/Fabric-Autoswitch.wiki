@@ -1,4 +1,7 @@
+The configuration is dynamic - when you save the file, the changes will be automatically applied in-game (may have a delay of a few seconds). Improper values will be ignored and the defaults used and restored on the next startup.
+
 Config:
+
     @DefaultValue("true")
     //Display toggle message above hotbar. Set to false for normal chat message
     Boolean toggleMsgOverHotbar();
