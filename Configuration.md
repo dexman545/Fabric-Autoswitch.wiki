@@ -1,4 +1,4 @@
-The configuration is dynamic - when you save the file, the changes will be automatically applied in-game (may have a delay of a few seconds). Improper values will be ignored and the defaults used and restored on the next startup.
+The configuration is dynamic - when you save the file, the changes will be automatically applied in-game (may have a delay of a few seconds). Improper values will be ignored and the defaults used. Defaults will be restored in the file on the next startup.
 
 Config:
 
