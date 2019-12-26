@@ -22,7 +22,6 @@ Config:
     //AutoSwitch for PvE
     Boolean switchForMobs();
 
-
     @DefaultValue("true")
     //AutoSwitch when in multiplayer
     Boolean switchInMP();
@@ -32,5 +31,5 @@ Config:
     Boolean switchbackBlocks();
 
     @DefaultValue("true")
-    //Return to previous slot after killing a mob
-    Boolean switchbackOnMobKill();
+    //Return to previous slot after attacking a mob
+    Boolean switchbackMobs();
