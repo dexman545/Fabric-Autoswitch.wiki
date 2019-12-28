@@ -33,3 +33,7 @@ Config:
     @DefaultValue("true")
     //Return to previous slot after attacking a mob
     Boolean switchbackMobs();
+
+    @DefaultValue("true")
+    //Let AutoSwitch control breaking a block with an empty collision box (ie. tall grass) when trying to attack a mob
+    Boolean controlMowingWhenFighting();
