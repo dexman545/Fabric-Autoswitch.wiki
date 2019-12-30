@@ -1,7 +1,10 @@
 ### Details
-Config is reloadable (up to 5 seconds delay to recognize changes)
+Config is reloadable (up to 5 seconds delay to recognize changes).
+
 Materials are case insensitive.
+
 Lists are comma-separated. Any incorrect material name will be shown in the log when the config (re)loads.
+
 Removing all items from a list will disable that tool type; default values listed below
 
 ### List of materials that AutoSwitch can recognize 
