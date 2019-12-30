@@ -1,7 +1,7 @@
 ### Details
 Config is reloadable (up to 5 seconds delay to recognize changes).
 
-Materials are case insensitive.
+Materials are case insensitive; order is irrelivant.
 
 Lists are comma-separated. Any incorrect material name will be shown in the log when the config (re)loads.
 
