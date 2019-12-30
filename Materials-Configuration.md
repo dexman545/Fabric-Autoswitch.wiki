@@ -56,7 +56,8 @@ Note: Not all names are the same between them.
 * portal
 * structure_void
 
-### List of Entity Groups AutoSwitch can Recognize
+### List of Entity Groups AutoSwitch can Recognize [EntityGroup config disabled]
+
 These go in the same lists as the materials do, and the same rules apply.
 
 See [Minecraft Wiki](https://minecraft.gamepedia.com/Mob#Weaknesses_and_immunities) for details.
