@@ -43,7 +43,7 @@ Config:
     Boolean disableHandSwingWhenMowing();
 
     @TokenizerClass(StringInputVerifier.class)
-    @DefaultValue("shears > swords > fortPicks > silkPicks > picks > silkAxes > fortAxes > axes > silkShovels > shovels > banes > smites > sharps > tridents > impalingTridents")
+    @DefaultValue("shears > swords > silkPicks > fortPicks > picks > silkAxes > fortAxes > axes > silkShovels > shovels > banes > smites > sharps > tridents > impalingTridents")
     //Order for tool priorities. Shared between blocks and mobs. Also set in StringInputVerifier
     //Some orders don't matter for entities, eg. impalingTridents will always be used if it can on the correct mob
     //Ex. ThisIsBefore > ThisIsAfter > Etc.
