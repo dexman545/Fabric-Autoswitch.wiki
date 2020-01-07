@@ -70,7 +70,7 @@ Note: groups are not the same and names may be different
 * Arthropod
 * undead
 
-### Default Configuration
+### Default Material Configuration
     @Separator(",")
     @DefaultValue("wood, plant, replaceable_plant, pumpkin")
     MaterialHandler[] axeTargetMaterials();
