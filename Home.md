@@ -42,8 +42,8 @@ When attacking an entity, AS will check for a few things:
 AS has no knowledge of enchantments not listed above.
 
 ### *Note
-    See [Minecraft Wiki](https://minecraft.gamepedia.com/Mob#Weaknesses_and_immunities) for details on entity groups.
-    Group names are not exactly the same between the wiki and what Fabric uses.
+See [Minecraft Wiki](https://minecraft.gamepedia.com/Mob#Weaknesses_and_immunities) for details on entity groups.
+Group names are not exactly the same between the wiki and what Fabric uses.
 
 ## Other
 AS has no knowledge of an item's "use" action, and therefore will do nothing to switch when the player tries to use something.
