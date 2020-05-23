@@ -15,5 +15,4 @@ it introduces, nor will I make users download a separate mod just so they have c
 
 **_All that said, not every user seems aware of the config folder. Or that mods can have configs without in-game GUIs. Hence, the current compromise solution: A screen with an explanation, and a button to open the config folder/files._**
 
-Will I continue poking at the proper solution? Yes, but it is not a priority. I do not understand rendering, and even this compromise solution was a pain to make, so the chances of me making anything passable are slim. PRs are welcome.
-
+Will I continue poking at the proper solution? Yes, but it is not a priority. I do not understand rendering, and even this compromise solution was a pain to make, so the chances of me making anything passable are slim. PRs are welcome. Once such a system is introduced, it would become critical, and thus be maintained: I'm not going to remove functionality from AutoSwitch once it has been introduced without a valid replacement. It would still be a secondary feature, meaning if I cannot fix it it gets nuked or preferably replaced.
