@@ -1,4 +1,7 @@
-TL;DR: It falls below other design priorities that conflict with it.
+### **TL;DR: It falls below other design priorities that conflict with it.**
+
+***
+
 
 AutoSwitch was a mod originally made by [thebombzen](https://github.com/thebombzen) and has existed for a very long time (dating back to even before 1.2.5, when I found it). This is a recreation of that mod for Fabric and modern Minecraft versions. Most major Minecraft versions have an autoswitch mod in some form, though the recent ones are made by different people. AutoSwitch is a simple quality of life mod, and therein lies the issue.
 
