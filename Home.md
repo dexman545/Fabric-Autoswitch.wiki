@@ -1,6 +1,7 @@
 Welcome to the Fabric Autoswitch wiki!
 
-![client](https://img.shields.io/badge/environment-client-1976d2?style=flat-square)
+![client](https://img.shields.io/badge/Environment-Client-1976d2?style=for-the-badge)
+![Fabric API](https://img.shields.io/badge/Requires-Fabric%20API-purple?style=for-the-badge&link=https://www.curseforge.com/minecraft/mc-mods/fabric-api&link=https://www.curseforge.com/minecraft/mc-mods/fabric-api)
 
 **Important topics are in the sidebar.**
 
