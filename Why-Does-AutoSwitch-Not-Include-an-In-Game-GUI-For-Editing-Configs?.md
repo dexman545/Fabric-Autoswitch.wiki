@@ -1,4 +1,4 @@
-### **TL;DR: It falls below other design priorities that conflict with it.**
+### **TL;DR: It falls below other design priorities that conflict with it. One will be worked on, but it is low priority at this time.**
 
 ***
 
