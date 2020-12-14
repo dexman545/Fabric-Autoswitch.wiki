@@ -15,14 +15,13 @@ These tools have some conditions that need to be satisfied:
 
 When attacking a block, AS checks a couple of things to see if it should proceed:
 1. AS is toggled on
-2. [Mowing Control](https://github.com/dexman545/Fabric-Autoswitch/wiki/Mowing-Control)
-3. AS is allowed based on the player's current state and the configuration
+2. AS is allowed based on the player's current state and the configuration
     * creative mode
     * in multiplayer
     * allowed to switch for blocks
-4. Found relevant tools in the player's hotbar
-5. A relevant tool targets that block's material based on the [Material Configuration](https://github.com/dexman545/Fabric-Autoswitch/wiki/Materials-Configuration#default-material-configuration)
-6. Then the tool is switched, and if switchback is enabled, it will return to the previous slot when the player's hand is no longer swinging.
+3. Found relevant tools in the player's hotbar
+4. A relevant tool targets that block's material based on the [Material Configuration](https://github.com/dexman545/Fabric-Autoswitch/wiki/Materials-Configuration#default-material-configuration)
+5. Then the tool is switched, and if switchback is enabled, it will return to the previous slot when the player's hand is no longer swinging.
 
 AS can be configured to recognize any registered enchantment.
 
@@ -49,4 +48,4 @@ See [Minecraft Wiki](https://minecraft.gamepedia.com/Mob#Weaknesses_and_immuniti
 Group names are not exactly the same between the wiki and what Fabric uses.
 
 ## Other
-If a mod's tools do not work automatically, tell the mod author of that mod to add their tools to the proper FabricToolTags.
+If a mod's tools do not work automatically, tell the mod author of that mod to add their tools to the proper FabricToolTags. Some mods may require other changes to function
