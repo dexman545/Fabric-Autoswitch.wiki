@@ -1,4 +1,5 @@
 ## Config Format
+
 the format is a comma-separated list of 'toolname[;enchantment ID]', where 'toolname' is any: 
 * any
 * pickaxe
@@ -10,7 +11,7 @@ the format is a comma-separated list of 'toolname[;enchantment ID]', where 'tool
 * sword
 * a specific item id, with the same formatting rules as enchantments.
 
-Enchant ID is optional. If present, it must be separated from the tool by a semicolon (';'). Enchant ID uses '-' instead of colons. A colon can be used, but must be preceded by a backslash. The list is ordered and will effect tool selection. You can add block/mob-specific overrides by adding it's id on a new line and adding values to the right of the equals sign ('=') as you would normally. Check the boat for an example. Removing the values after the equals sign will disable the switch. In the case of overrides, the entire line may be removed.
+Enchant ID is optional. If present, it must be separated from the tool by a semicolon (';'). Enchant ID uses '!' instead of colons. A colon can be used, but must be preceded by a backslash. The list is ordered and will effect tool selection. You can add block/mob-specific overrides by adding it's id on a new line and adding values to the right of the equals sign ('=') as you would normally. Check the boat for an example. Removing the values after the equals sign will disable the switch. In the case of overrides, the entire line may be removed.
 
 ### Details
 Config is reloadable (up to 5 seconds delay to recognize changes).
@@ -41,7 +42,7 @@ Note: groups are not the same and names may be different
 * Arthropod
 * undead
 
-### Default Material Configuration
+### Default Material Configuration THIS IS OUTDATED AND IN A BAD FORMAT - DEFAULTS ARE NOT LISTED IN THE CONFIG FILE ABOVE EACH OPTION
 
  
     @DefaultValue("")
