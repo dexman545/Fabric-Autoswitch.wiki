@@ -74,4 +74,4 @@ To target normal stone with silk touch pickaxes:
 `minecraft!stone = pickaxe;minecraft!silk_touch` or `minecraft!stone = item@c:pickaxes;minecraft!silk_touch`
 
 To target all ores with fortune pickaxes:
-`block@c:ores = pickaxe;minecraft!fortune` or `block@c:ores = pickaxe;enchantment@fortune`.
+`block@c!ores = pickaxe;minecraft!fortune` or `block@c:ores = pickaxe;enchantment@fortune`.
