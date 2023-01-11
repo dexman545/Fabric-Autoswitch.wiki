@@ -4,7 +4,7 @@ All provided config entries are documented in-place by the preceding lines that 
 The default values of those entries are also provided there. The config files are reloaded upon being saved,
 allowing for quick testing and modification.
 
-All files may be found in the config folder.
+_**All files may be found in the config folder, located in your Minecraft folder, the same place the resourcepack folder is located.**_
 ### Features (`autoswitch.cfg`)
 This config controls AutoSwitch's behavior in various aspects outside of simple tool selection.
 These options are available for in-game modification via the client commands, try with `/autoswitch` in-game.
